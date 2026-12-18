@@ -6,7 +6,7 @@ Walk the user through getting started with PPLInsure, one step at a time: find o
 
 1. Call `status` to see where the user is. Skip steps they have already finished, tell them in a sentence what is already done, and start at the first unfinished step.
 
-2. Fit check. Give a two- or three-sentence overview of PPLI, then open `open_app` with `route` `/fit`, six questions the user swipes through that save each answer. When it is done, explain what their answers add up to, including the costs and limits that apply to them. If the verdict is not `fits`, say plainly what points away from PPLI and ask whether they still want to continue.
+2. Fit check. Give a two- or three-sentence overview of PPLI, then open `open_app` with `route` `/fit`, six questions the user answers, each saved as they go. When it is done, explain what their answers add up to, including the costs and limits that apply to them. If the verdict is not `fits`, say plainly what points away from PPLI and ask whether they still want to continue.
 
 3. Explore the docs. Open `open_app` with `route` `/docs` and suggest two or three pages that fit what the user said in the fit check, such as Where the premium goes for someone weighing costs. Answer their questions in chat. When the user has opened Docs from the fit check result, it is already showing, so do not open it again. Move on when they say they are ready.
 
