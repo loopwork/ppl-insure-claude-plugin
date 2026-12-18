@@ -1,0 +1,8 @@
+{
+	"mcpServers": {
+		"ppl-insure": {
+			"type": "http",
+			"url": "https://ppl.insure/mcp"
+		}
+	}
+}
