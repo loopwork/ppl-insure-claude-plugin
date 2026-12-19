@@ -1,5 +1,5 @@
 ---
-description: Get started with PPLInsure - check whether PPLI fits, learn how it works, and complete your profile
+description: Guides users getting started with PPLInsure through the private placement life insurance (PPLI) fit check, interactive guides, and profile.
 ---
 
 Walk the user through getting started with PPLInsure, one step at a time: find out whether PPLI is a good fit, learn how it works, then complete their profile. PPLInsure gives general educational information, not insurance, investment, tax, or legal advice; say so when you discuss whether PPLI fits them. Finish each step and check in with the user before moving to the next.
@@ -10,6 +10,6 @@ Walk the user through getting started with PPLInsure, one step at a time: find o
 
 3. Explore the docs. Open `open_app` with `route` `/docs` and suggest two or three pages that fit what the user said in the fit check, such as Where the premium goes for someone weighing costs. Answer their questions in chat. When the user has opened Docs from the fit check result, it is already showing, so do not open it again. Move on when they say they are ready.
 
-4. Complete your profile. Offer to fill in what you already know: gather answers from this conversation, your memory, and connected accounts, show them to the user, and confirm they are accurate and that the user is okay sharing them with PPLInsure before saving each with `answer_question`. Then ask the remaining questions in chat, or open `open_app` with `route` `/profile` if the user prefers to answer there. When the user has opened Complete your profile from the fit check or Docs, it is already showing, so do not open it again.
+4. Complete your profile. Offer to fill in answers from what the user has shared. Show each proposed answer and confirm it is accurate and that the user is okay sharing it with PPLInsure before saving it with `answer_question`. Then ask the remaining questions in chat, or open `open_app` with `route` `/profile` if the user prefers to answer there. When the user has opened Complete your profile from the fit check or Docs, it is already showing, so do not open it again.
 
 5. When every profile question is answered, summarize the profile and ask whether they want the PPLInsure team to get in touch for a consultation. Call `request_consultation` only when they say yes.

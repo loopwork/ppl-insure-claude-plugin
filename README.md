@@ -10,11 +10,11 @@ With PPLInsure, Claude can:
 
 - Open the fit check, six questions you swipe through to see whether PPLI suits you. Its result can open Docs or Complete your profile in place.
 - Open Docs, short interactive pages on the basics, case studies, where each premium dollar goes, the steps to a policy, the rules, trusts and other structures, and advanced topics.
-- Open Complete your profile, your goals, family, and finances, or fill in what it already knows from its memories and your connected accounts and confirm it with you first.
-- Save any answer you give in chat, and tell you where you are and what to do next.
+- Help fill in your goals, family, and finances from what you share in chat. To use a memory or a connected account, tell Claude which source to check. Claude confirms each proposed answer with you first.
+- Save the answers you approve, and tell you where you are and what to do next.
 - Ask the PPLInsure team to get in touch for a consultation once your profile is complete. No tool quotes, applies for, or binds a policy.
 
-None of this deletes anything or reaches a service outside PPLInsure. You sign in with OAuth, and your answers stay in your PPLInsure account, where you can review them and disconnect Claude at any time. PPLInsure gives general educational information, not insurance, investment, tax, or legal advice.
+You sign in with OAuth. Your answers stay in your PPLInsure account. You can review them in the app and disconnect PPLInsure in Claude’s settings. PPLInsure gives general educational information, not insurance, investment, tax, or legal advice.
 
 ## Set it up
 

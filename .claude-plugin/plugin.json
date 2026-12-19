@@ -1,8 +1,7 @@
 {
 	"name": "ppl-insure",
-	"displayName": "PPLInsure",
-	"version": "0.1.88",
-	"description": "See whether private placement life insurance (PPLI) fits you, right in Claude. Ask \"Is PPLI right for me?\" to answer a six-question fit check, \"Teach me about PPLI\" for short interactive pages on costs, rules, and trusts, or \"Complete my profile\" and Claude fills in what it knows, then asks you the rest. When you're ready, request a consultation with the PPLInsure team. General information, not insurance advice.",
+	"version": "0.1.89",
+	"description": "Explore private placement life insurance (PPLI) with a six-question fit check and interactive guides. Save your profile and request a consultation. Educational only, no quotes or advice.",
 	"author": {
 		"name": "PPLInsure",
 		"url": "https://ppl.insure"
@@ -17,6 +16,7 @@
 		"wealth planning"
 	],
 	"homepage": "https://ppl.insure",
+	"displayName": "PPLInsure",
 	"repository": "https://github.com/loopwork/ppl-insure-claude-plugin",
 	"documentationUrl": "https://ppl.insure/docs",
 	"supportUrl": "https://ppl.insure/support",
