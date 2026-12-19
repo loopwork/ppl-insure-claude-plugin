@@ -20,7 +20,7 @@ You sign in with OAuth. Your answers stay in your PPLInsure account. You can rev
 
 You need a Claude plan that allows connectors, and a PPLInsure account, which you can create when you first connect.
 
-1. In Claude, open the Connectors directory, find PPLInsure, and choose Connect. To add it by URL instead, add a custom connector with `https://ppl.insure/mcp`.
+1. In Claude, open the Connectors directory, find PPLInsure, and choose Connect. To add it by URL instead, add a custom connector with `https://ppl.insure/mcp/claude`.
 2. Sign in to PPLInsure, or create an account, and choose Allow.
 3. Turn PPLInsure on in a conversation and ask one of the things to ask below.
 

@@ -2,7 +2,7 @@
 	"mcpServers": {
 		"ppl-insure": {
 			"type": "http",
-			"url": "https://ppl.insure/mcp"
+			"url": "https://ppl.insure/mcp/claude"
 		}
 	}
 }
